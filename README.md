@@ -1,6 +1,8 @@
-# OverTheWireBandit
+# OverTheWire Bandit Walkthrough: Solutions for Levels 0–34
 
-A comprehensive field manual for the OverTheWire Bandit wargame (Levels 0–34). Includes step-by-step solutions and detailed Linux cheat sheets for CTF tools like Git, SSH and Nmap.
+A complete **OverTheWire Bandit walkthrough** with a step-by-step solution for every level from **Level 0 to Level 34**: the goal, the commands that solve it, an explanation of why they work, and screenshots. It also includes Linux cheat sheets for the tools Bandit teaches, like `find`, `grep`, SSH, `nc`, `openssl`, `nmap`, cron and Git.
+
+Good for beginners learning the Linux command line and for CTF players who are stuck on a level and want a hint, without spoiling the passwords.
 
 ## 📖 About This Repository
 
@@ -14,44 +16,44 @@ Whether you are a beginner looking to learn the shell or a CTF player needing a 
 
 ## Levels
 
-Each level has its own page with the goal, the commands, my notes and screenshots.
+Each Bandit level has its own page with the goal, the commands, my notes and screenshots.
 
 | Level | Topic | Cheat sheets |
 | --- | --- | --- |
-| [0 → 1](levels/level-00.md) | SSH login | [find](CheatSheets/find.md) |
-| [1 → 2](levels/level-01.md) | File named `-` | [find](CheatSheets/find.md) |
-| [2 → 3](levels/level-02.md) | Spaces and dashes in a file name | [find](CheatSheets/find.md) |
-| [3 → 4](levels/level-03.md) | Hidden files | [find](CheatSheets/find.md) |
-| [4 → 5](levels/level-04.md) | Finding the human-readable file | [find](CheatSheets/find.md) |
-| [5 → 6](levels/level-05.md) | find by size and permissions | [find](CheatSheets/find.md) |
-| [6 → 7](levels/level-06.md) | find by owner and group | [find](CheatSheets/find.md) |
-| [7 → 8](levels/level-07.md) | grep | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
-| [8 → 9](levels/level-08.md) | sort and uniq | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
-| [9 → 10](levels/level-09.md) | strings | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
-| [10 → 11](levels/level-10.md) | base64 | [Text processing](CheatSheets/text-processing.md) |
-| [11 → 12](levels/level-11.md) | ROT13 with tr | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
-| [12 → 13](levels/level-12.md) | Hexdump and repeated compression | [Text processing](CheatSheets/text-processing.md) |
-| [13 → 14](levels/level-13.md) | SSH private key | [Networking](CheatSheets/networking.md) |
-| [14 → 15](levels/level-14.md) | Sending data to a port | [Networking](CheatSheets/networking.md) |
-| [15 → 16](levels/level-15.md) | SSL/TLS with openssl | [Networking](CheatSheets/networking.md) |
-| [16 → 17](levels/level-16.md) | Port scan and SSL | [Networking](CheatSheets/networking.md) |
-| [17 → 18](levels/level-17.md) | diff | [diff](CheatSheets/diff.md) |
-| [18 → 19](levels/level-18.md) | Login block in .bashrc | [Networking](CheatSheets/networking.md) |
-| [19 → 20](levels/level-19.md) | Setuid binary | [Setuid](CheatSheets/setuid.md) |
-| [20 → 21](levels/level-20.md) | Listener and setuid client | [Setuid](CheatSheets/setuid.md), [Job control](CheatSheets/job-control.md), [Networking](CheatSheets/networking.md) |
-| [21 → 22](levels/level-21.md) | Reading a cron job | [Cron](CheatSheets/cron.md) |
-| [22 → 23](levels/level-22.md) | Cron script with md5sum | [Cron](CheatSheets/cron.md), [Bash scripting](CheatSheets/bash-scripting.md) |
-| [23 → 24](levels/level-23.md) | Your own script run by cron | [Cron](CheatSheets/cron.md), [Bash scripting](CheatSheets/bash-scripting.md) |
-| [24 → 25](levels/level-24.md) | Brute-forcing a PIN | [Bash scripting](CheatSheets/bash-scripting.md), [Networking](CheatSheets/networking.md) |
-| [25 → 26](levels/level-25.md) | Escaping a restricted shell with more and vi | [more / vi / id](CheatSheets/more-vi-id.md) |
-| [26 → 27](levels/level-26.md) | Setuid binary again | [Setuid](CheatSheets/setuid.md) |
-| [27 → 28](levels/level-27.md) | git clone | [Git](CheatSheets/git.md) |
-| [28 → 29](levels/level-28.md) | git log | [Git](CheatSheets/git.md) |
-| [29 → 30](levels/level-29.md) | git branches | [Git](CheatSheets/git.md) |
-| [30 → 31](levels/level-30.md) | git tags | [Git](CheatSheets/git.md) |
-| [31 → 32](levels/level-31.md) | git push | [Git](CheatSheets/git.md) |
-| [32 → 33](levels/level-32.md) | The uppercase shell | [Bash scripting](CheatSheets/bash-scripting.md) |
-| [33 → 34](levels/level-33.md) | The end |  |
+| [0 → 1](levels/bandit-level-00.md) | SSH login | [find](CheatSheets/find.md) |
+| [1 → 2](levels/bandit-level-01.md) | File named `-` | [find](CheatSheets/find.md) |
+| [2 → 3](levels/bandit-level-02.md) | Spaces and dashes in a file name | [find](CheatSheets/find.md) |
+| [3 → 4](levels/bandit-level-03.md) | Hidden files | [find](CheatSheets/find.md) |
+| [4 → 5](levels/bandit-level-04.md) | Finding the human-readable file | [find](CheatSheets/find.md) |
+| [5 → 6](levels/bandit-level-05.md) | find by size and permissions | [find](CheatSheets/find.md) |
+| [6 → 7](levels/bandit-level-06.md) | find by owner and group | [find](CheatSheets/find.md) |
+| [7 → 8](levels/bandit-level-07.md) | grep | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
+| [8 → 9](levels/bandit-level-08.md) | sort and uniq | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
+| [9 → 10](levels/bandit-level-09.md) | strings | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
+| [10 → 11](levels/bandit-level-10.md) | base64 | [Text processing](CheatSheets/text-processing.md) |
+| [11 → 12](levels/bandit-level-11.md) | ROT13 with tr | [Text processing](CheatSheets/text-processing.md), [Pipes](CheatSheets/pipes.md) |
+| [12 → 13](levels/bandit-level-12.md) | Hexdump and repeated compression | [Text processing](CheatSheets/text-processing.md) |
+| [13 → 14](levels/bandit-level-13.md) | SSH private key | [Networking](CheatSheets/networking.md) |
+| [14 → 15](levels/bandit-level-14.md) | Sending data to a port | [Networking](CheatSheets/networking.md) |
+| [15 → 16](levels/bandit-level-15.md) | SSL/TLS with openssl | [Networking](CheatSheets/networking.md) |
+| [16 → 17](levels/bandit-level-16.md) | Port scan and SSL | [Networking](CheatSheets/networking.md) |
+| [17 → 18](levels/bandit-level-17.md) | diff | [diff](CheatSheets/diff.md) |
+| [18 → 19](levels/bandit-level-18.md) | Login block in .bashrc | [Networking](CheatSheets/networking.md) |
+| [19 → 20](levels/bandit-level-19.md) | Setuid binary | [Setuid](CheatSheets/setuid.md) |
+| [20 → 21](levels/bandit-level-20.md) | Listener and setuid client | [Setuid](CheatSheets/setuid.md), [Job control](CheatSheets/job-control.md), [Networking](CheatSheets/networking.md) |
+| [21 → 22](levels/bandit-level-21.md) | Reading a cron job | [Cron](CheatSheets/cron.md) |
+| [22 → 23](levels/bandit-level-22.md) | Cron script with md5sum | [Cron](CheatSheets/cron.md), [Bash scripting](CheatSheets/bash-scripting.md) |
+| [23 → 24](levels/bandit-level-23.md) | Your own script run by cron | [Cron](CheatSheets/cron.md), [Bash scripting](CheatSheets/bash-scripting.md) |
+| [24 → 25](levels/bandit-level-24.md) | Brute-forcing a PIN | [Bash scripting](CheatSheets/bash-scripting.md), [Networking](CheatSheets/networking.md) |
+| [25 → 26](levels/bandit-level-25.md) | Escaping a restricted shell with more and vi | [more / vi / id](CheatSheets/more-vi-id.md) |
+| [26 → 27](levels/bandit-level-26.md) | Setuid binary again | [Setuid](CheatSheets/setuid.md) |
+| [27 → 28](levels/bandit-level-27.md) | git clone | [Git](CheatSheets/git.md) |
+| [28 → 29](levels/bandit-level-28.md) | git log | [Git](CheatSheets/git.md) |
+| [29 → 30](levels/bandit-level-29.md) | git branches | [Git](CheatSheets/git.md) |
+| [30 → 31](levels/bandit-level-30.md) | git tags | [Git](CheatSheets/git.md) |
+| [31 → 32](levels/bandit-level-31.md) | git push | [Git](CheatSheets/git.md) |
+| [32 → 33](levels/bandit-level-32.md) | The uppercase shell | [Bash scripting](CheatSheets/bash-scripting.md) |
+| [33 → 34](levels/bandit-level-33.md) | The end |  |
 
 ## Cheat Sheets
 
